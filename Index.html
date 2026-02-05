@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Владислав | Агент по недвижимости</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Владислав<span class="logo-dot">.</span></div>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home" class="active">Главная</a></li>
+                    <li><a href="#approach">Подход</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#approach">Мой подход</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        
+            </div>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="home">
+        <div class="hero-background" id="heroBg"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="container hero-content">
+            <h1>Ваш персональный гид <br>в мире недвижимости. <span id="typed-text"></span></h1>
+            <p class="hero-subtitle">Я сосредоточен на вашем результате. Вместе мы найдём лучшее решение, будь то покупка первой квартиры, выгодная продажа или безопасная сделка. Внимание к деталям и полное сопровождение.</p>
+            <a href="#contact" class="cta-button">Бесплатная консультация</a>
+        </div>
+        
+        <a href="#approach" class="scroll-down">
+            Как я работаю
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- СЕКЦИЯ "ПОДХОД" -->
+    <section id="approach">
+        <div class="container">
+            <h2 class="section-title">Мой подход</h2>
+            <div class="approach-content">
+                <div class="approach-photo">
+                    <img src="image/mePhoto.jpg" alt="Владислав, агент по недвижимости">
+                </div>
+                
+                <div class="approach-text">
+                    <h3>Работаю с каждым клиентом, как с единственным</h3>
+                    <p class="lead">Моя задача — не просто найти или продать объект, а решить вашу задачу оптимальным способом. Уделяю максимум внимания деталям, чтобы вы чувствовали уверенность на каждом этапе.</p>
+                    
+                    <div class="principles-compact">
+                        <div class="principle-item">
+                            <div class="principle-icon"><i class="fas fa-search"></i></div>
+                            <div class="principle-text">
+                                <h4>Детальный анализ</h4>
+                                <p>Проверяю объекты и документы, чтобы минимизировать риски</p>
+                            </div>
+                        </div>
+                        
+                        <div class="principle-item">
+                            <div class="principle-icon"><i class="fas fa-user-check"></i></div>
+                            <div class="principle-text">
+                                <h4>Полное вовлечение</h4>
+                                <p>Ваш проект — моя главная задача. Всегда на связи</p>
+                            </div>
+                        </div>
+                        
+                        <div class="principle-item">
+                            <div class="principle-icon"><i class="fas fa-handshake"></i></div>
+                            <div class="principle-text">
+                                <h4>Честные переговоры</h4>
+                                <p>Прозрачная коммуникация для выгодного всем результата</p>
+                            </div>
+                        </div>
+                        
+                        <div class="principle-item">
+                            <div class="principle-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="principle-text">
+                                <h4>Безопасность сделки</h4>
+                                <p>Сопровождаю до финальной записи в Росреестре</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-home"></i></div>
+                    <h3>Покупка недвижимости</h3>
+                    <p>Помогу найти идеальный вариант по вашим критериям и бюджету. Организую просмотры, проверю юридическую чистоту, сопровожу сделку.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-sign-out-alt"></i></div>
+                    <h3>Продажа недвижимости</h3>
+                    <p>Разработаю стратегию продажи, сделаю качественное описание и фото, размещу на всех площадках, проведу безопасные показы.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Сопровождение сделок</h3>
+                    <p>Возьму на себя все переговоры, подготовку документов и организацию расчётов для безопасного и быстрого завершения сделки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Начнём диалог</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Контакты</h3>
+                    <div class="contact-details">
+                        <p>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+79501234567">+7 (953) 804-98-96</a>
+                        </p>
+                        <p>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:vladel@example.com">v.rejngardt@goroda.company</a>
+                        </p>
+                        <p>
+                            <i class="fab fa-telegram"></i>
+                            <a href="https://t.me/stortingg" target="_blank">Telegram</a>
+                        </p>
+                    </div>
+                    <p style="margin-top: 2rem; color: var(--color-text); font-size: 0.95rem;">
+                        Отвечу на все вопросы в течение часа.
+                    </p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <input type="text" name="name" placeholder="Ваше имя *" required>
+                    <input type="tel" name="phone" placeholder="Телефон для связи *" required>
+                    <input type="email" name="email" placeholder="Email (необязательно)">
+                    <textarea name="message" rows="4" placeholder="Опишите вашу задачу в двух словах"></textarea>
+                    <button type="submit" class="cta-button">Отправить запрос</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Владислав<span class="logo-dot">.</span></div>
+            <p class="footer-tagline">Ваш персональный агент в мире недвижимости. Работаю на результат, а не на галочку.</p>
+            
+            <div class="social-links">
+                <a href="https://t.me/stortingg" target="_blank">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="https://wa.me/79538049896" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a  href="tel:+79990000000" target="_blank">
+                    <i class="fa fa-phone"></i>
+                </a>
+            </div>
+            
+            <div class="copyright">
+                &copy; <span id="currentYear"></span> Владислав.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ПЕЧАТНАЯ МАШИНКА
+        const typedTextSpan = document.getElementById('typed-text');
+        const textArray = ['Без лишних обещаний.', 'Шаг за шагом.', 'С фокусом на вас.', 'С гарантией чистоты сделки.'];
+        const typingDelay = 100;
+        const erasingDelay = 80;
+        const newTextDelay = 1500;
+        let textArrayIndex = 0;
+        let charIndex = 0;
+        
+        function type() {
+            if (charIndex < textArray[textArrayIndex].length) {
+                typedTextSpan.textContent += textArray[textArrayIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, typingDelay);
+            } else {
+                setTimeout(erase, newTextDelay);
+            }
+        }
+        
+        function erase() {
+            if (charIndex > 0) {
+                typedTextSpan.textContent = textArray[textArrayIndex].substring(0, charIndex-1);
+                charIndex--;
+                setTimeout(erase, erasingDelay);
+            } else {
+                textArrayIndex++;
+                if(textArrayIndex >= textArray.length) textArrayIndex = 0;
+                setTimeout(type, typingDelay + 500);
+            }
+        }
+        
+        // МОБИЛЬНОЕ МЕНЮ
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mobileNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Закрытие меню при клике на ссылку
+        document.querySelectorAll('.mobile-nav a').forEach(link => {
+            link.addEventListener('click', function() {
+                mobileNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // ПАРАЛЛАКС
+        const heroBg = document.getElementById('heroBg');
+        if (heroBg) {
+            window.addEventListener('scroll', function() {
+                const scrolled = window.pageYOffset;
+                const rate = scrolled * -0.5;
+                heroBg.style.transform = 'translate3d(0px, ' + rate + 'px, 0px)';
+            });
+        }
+        
+        // ПЛАВНЫЙ СКРОЛЛ
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // ФОРМА
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            alert(`Спасибо, ${name}! Я получил вашу заявку и свяжусь с вами в течение часа.`);
+            this.reset();
+        });
+        
+        // ТЕКУЩИЙ ГОД
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // АВТОЗАПУСК
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(type, 1000);
+            
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768 && mobileNav.classList.contains('active')) {
+                    mobileNav.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
